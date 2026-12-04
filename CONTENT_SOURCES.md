@@ -30,13 +30,14 @@ Personal telephone numbers are omitted from the HTML profile; the downloadable P
 
 ## Publication verification and differences
 
-1. **SSE-Bio**: [arXiv](https://arxiv.org/abs/2608.22132) confirms the title, authors, and acceptance to EMNLP 2026. [Glasgow's record](https://eprints.gla.ac.uk/393563/) gives acceptance on 21 August 2026. The website states “Accepted” and uses that month for its news item.
+1. **SSE-Bio**: [arXiv](https://arxiv.org/abs/2608.22132) confirms the title, authors, and acceptance to EMNLP 2026. [Glasgow's record](https://eprints.gla.ac.uk/393563/) gives acceptance on 21 August 2026. The news item uses that month. The publication list labels both papers EMNLP Findings 2026.
 2. **GraphMed-LT**: [arXiv](https://arxiv.org/abs/2510.03536) confirms the title, authors, and acceptance to EMNLP 2026. [Glasgow's record](https://eprints.gla.ac.uk/393562/) gives acceptance on 21 August 2026.
 3. **ExplainBind**: title and complete author list follow the user-provided CV, including Jiangning Song, Yumeng Zhang, and the full name William M. Oldham. This is newer than the author list on the [project page](https://zhaohanm.github.io/ExplainBind/). The CV links [bioRxiv version 3](https://www.biorxiv.org/content/10.64898/2026.03.03.707476v3); the website labels it a 2026 preprint and does not infer journal acceptance. The bioRxiv page could not be read through the web tool, so its complete metadata was not independently checked.
 4. **InteractBind**: [arXiv](https://arxiv.org/abs/2605.24045) confirms the title, author order, and 2026 preprint. No conference acceptance is claimed. [Code](https://github.com/ZhaohanM/InteractBind) and [dataset](https://huggingface.co/datasets/Zhaohan-Meng/InteractBind) links come from the CV.
 5. **FusionDTI**: the CV's broad “EMNLP 2025” label is made precise as **Findings of EMNLP 2025**, using the [ACL Anthology publication record](https://aclanthology.org/2025.findings-emnlp.237/). The published paper link replaces the CV's arXiv link. Author order and title follow ACL Anthology.
 6. **FusionGDA**: [publisher record](https://academic.oup.com/bib/article/25/5/bbae380/7735275) and [Glasgow record](https://eprints.gla.ac.uk/328908/) confirm the 2024 Briefings in Bioinformatics publication and authors.
 7. **SPGNN**: the [publisher record](https://academic.oup.com/bib/article/24/5/bbad317/7256790) confirms the 2023 Briefings in Bioinformatics publication and six-author order. The [code link](https://github.com/zixwang/SPGNN) comes from the CV.
+8. **MARRI**: the [bioRxiv preprint](https://doi.org/10.64898/2026.11.17.767455) was posted on 18 November 2026. The title and nine-author list follow the DOI record.
 
 Code, demo, dataset, and project links are transcribed from the CV. They do not imply that interactive demos are continuously available. Journal impact factors and conference rankings are omitted because they are unnecessary for identifying the work and may change.
 
