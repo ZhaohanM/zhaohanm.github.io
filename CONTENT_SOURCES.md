@@ -4,9 +4,9 @@ Prepared on 9 October 2026; re-audited against all three CV pages on 10 October 
 
 ## Primary personal source
 
-The user-provided CV supplies the seven-publication selection, complete author lists, education, research appointments, supervisor links, research interests, five funding and honour entries, community contribution, and professional service. At the owner's explicit request, the original CV is available unchanged through the Download CV button.
+The October 2026 CV supplied the original seven-publication selection, complete author lists, education, research appointments, supervisor links, research interests, five funding and honour entries, community contribution, and professional service. The Download CV button links to the updated PDF, which records InteractBind’s acceptance to ICLR 2027.
 
-Personal telephone numbers are omitted from the HTML profile; the downloadable PDF remains unchanged. All five funding amounts and both research-visit funding sources are reproduced from the CV. The current visiting appointment's February 2027 end is labelled as planned; the PhD's June 2027 completion is labelled as expected. Both EMNLP 2026 (Budapest, Hungary) and ECIR 2024 (Glasgow, UK) volunteer roles are included exactly as listed in the CV, without implying the 2026 conference has already taken place. The [EMNLP conference website](https://2026.emnlp.org/) confirms Budapest and dates of 24–29 October 2026; the role itself is sourced to the user's CV and explicit correction. No talks, tutorials, awards, education dates, or roles are invented.
+Personal telephone numbers are omitted from the HTML profile. All five funding amounts and both research-visit funding sources are reproduced from the CV. The current visiting appointment's February 2027 end is labelled as planned; the PhD's June 2027 completion is labelled as expected. Both EMNLP 2026 (Budapest, Hungary) and ECIR 2024 (Glasgow, UK) volunteer roles are included exactly as listed in the CV, without implying the 2026 conference has already taken place. The [EMNLP conference website](https://2026.emnlp.org/) confirms Budapest and dates of 24–29 October 2026; the role itself is sourced to the user's CV and explicit correction. No talks, tutorials, awards, education dates, or roles are invented.
 
 ## Completeness audit — 10 October 2026
 
@@ -17,8 +17,8 @@ Personal telephone numbers are omitted from the HTML profile; the downloadable P
 - All five conference-reviewing entries, the journal-reviewing entry, and both volunteering entries are present. Full conference names are expanded to match the CV.
 - Technical Skills is intentionally omitted from the homepage at the user's explicit request on 10 October 2026; it is not a missing item from the audit.
 - Mentoring of Kaiyan Ling, an undergraduate Computer Science student at Massachusetts Institute of Technology (MIT), and the interests in fishing, hiking, and mountaineering were supplied directly by the user on 10 October 2026. No dates, projects, external student profile links, or formal supervisory status are inferred.
-- Only the Harvard email from the GitHub profile is displayed, following the user’s request to keep a single contact address. The original CV remains unchanged.
-- The CV remains available unchanged through the download button. Telephone numbers, rankings/impact factors, and the historical 2.5k repository star count are not repeated in the HTML; these are not omitted roles, qualifications, or publications.
+- Only the Harvard email from the GitHub profile is displayed, following the user’s request to keep a single contact address. The CV was unchanged at the time of this audit.
+- The original PDF was available through the download button at the time of this audit. Telephone numbers, rankings/impact factors, and the historical 2.5k repository star count are not repeated in the HTML; these are not omitted roles, qualifications, or publications.
 
 ## Public profile sources
 
@@ -33,8 +33,8 @@ Personal telephone numbers are omitted from the HTML profile; the downloadable P
 1. **SSE-Bio**: [arXiv](https://arxiv.org/abs/2608.22132) confirms the title, authors, and acceptance to EMNLP 2026. [Glasgow's record](https://eprints.gla.ac.uk/393563/) gives acceptance on 21 August 2026. The news item uses that month. The publication list labels both papers EMNLP Findings 2026.
 2. **GraphMed-LT**: [arXiv](https://arxiv.org/abs/2510.03536) confirms the title, authors, and acceptance to EMNLP 2026. [Glasgow's record](https://eprints.gla.ac.uk/393562/) gives acceptance on 21 August 2026.
 3. **ExplainBind**: title and complete author list follow the user-provided CV, including Jiangning Song, Yumeng Zhang, and the full name William M. Oldham. This is newer than the author list on the [project page](https://zhaohanm.github.io/ExplainBind/). The CV links [bioRxiv version 3](https://www.biorxiv.org/content/10.64898/2026.03.03.707476v3); the website labels it a 2026 preprint and does not infer journal acceptance. The bioRxiv page could not be read through the web tool, so its complete metadata was not independently checked.
-4. **InteractBind**: [arXiv](https://arxiv.org/abs/2605.24045) confirms the title, author order, and 2026 preprint. No conference acceptance is claimed. [Code](https://github.com/ZhaohanM/InteractBind) and [dataset](https://huggingface.co/datasets/Zhaohan-Meng/InteractBind) links come from the CV.
-5. **FusionDTI**: the CV's broad “EMNLP 2025” label is made precise as **Findings of EMNLP 2025**, using the [ACL Anthology publication record](https://aclanthology.org/2025.findings-emnlp.237/). The published paper link replaces the CV's arXiv link. Author order and title follow ACL Anthology.
+4. **InteractBind**: [arXiv](https://arxiv.org/abs/2605.24045) confirms the title, author order, and 2026 preprint. On 17 December 2026, the author confirmed acceptance to **ICLR 2027**. The paper now leads the Published section, and the December news item links to the preprint. [Code](https://github.com/ZhaohanM/InteractBind) and [dataset](https://huggingface.co/datasets/Zhaohan-Meng/InteractBind) links come from the CV.
+5. **FusionDTI**: the venue is listed as **EMNLP Findings 2025** to match the 2026 entries, following the [ACL Anthology publication record](https://aclanthology.org/2025.findings-emnlp.237/). The published paper link replaces the CV's arXiv link. Author order and title follow ACL Anthology.
 6. **FusionGDA**: [publisher record](https://academic.oup.com/bib/article/25/5/bbae380/7735275) and [Glasgow record](https://eprints.gla.ac.uk/328908/) confirm the 2024 Briefings in Bioinformatics publication and authors.
 7. **SPGNN**: the [publisher record](https://academic.oup.com/bib/article/24/5/bbad317/7256790) confirms the 2023 Briefings in Bioinformatics publication and six-author order. The [code link](https://github.com/zixwang/SPGNN) comes from the CV.
 8. **MARRI**: the [bioRxiv preprint](https://doi.org/10.64898/2026.11.17.767455) was posted on 18 November 2026. The title and nine-author list follow the DOI record.
@@ -55,8 +55,12 @@ On 11 October 2026, the owner approved a MapMyVisitors footer widget after being
 
 ## Language versions
 
-On 11 October 2026, the owner requested an English/Chinese language switch. The Chinese version translates the existing verified English content without adding biographical claims. Personal names retain their supplied Romanized spelling; publication titles, author lists, and thesis titles retain their original English. Dates, qualifications, funding amounts, links, and planned/expected timeline labels are preserved. The original downloadable CV and the third-party map image are unchanged.
+On 11 October 2026, the owner requested an English/Chinese language switch. The Chinese version translates the existing verified English content without adding biographical claims. Personal names retain their supplied Romanized spelling; publication titles, author lists, and thesis titles retain their original English. Dates, qualifications, funding amounts, links, and planned/expected timeline labels are preserved. The language switch preserves the same downloadable CV and third-party map image in both languages.
 
 ## External PhD supervision — 13 October 2026
 
 The owner explicitly identified Prof. Zaiqiao Meng (University of Cambridge) and Dr. Hao Xu (Harvard University) as external PhD supervisors. These relationships and affiliations are added to the English and Chinese biography and PhD education entry using the existing profile links. The Glasgow supervisors and the separate Harvard visiting-research appointment are retained.
+
+## Publications — 17 December 2026
+
+The Published section includes six accepted or published papers. Under Review lists MARRI, Learning What Matters and ExplainBind. The December CV provides the title, author order and ACL Rolling Review cycle for Learning What Matters. The other two entries link to their bioRxiv records.
